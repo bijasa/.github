@@ -80,10 +80,10 @@ flowchart LR
     U(["<b>01 · Understand</b><br/>how the work runs today,<br/>who is involved, what good looks like"])
     S(["<b>02 · Shape</b><br/>what to build first, how it is measured,<br/>scope and cost agreed up front"])
     B(["<b>03 · Build</b><br/>short cycles, working software<br/>at the end of each"])
-    G(["<b>04 · Grow</b><br/>launch, handover and support;<br/>we stay to measure and improve"])
+    G(["<b>04 · Grow</b><br/>launch, handover and support,<br/>we stay to measure and improve"])
     U --> S --> B --> G
-    B -. "test on real cases" .-> B
-    G -. "plan what comes next" .-> S
+    B -. test on real cases .-> B
+    G -. plan what comes next .-> S
     classDef ring fill:#18130e,stroke:#c3773e,stroke-width:2px,color:#f4f0e7
     class U,S,B,G ring
 ```
