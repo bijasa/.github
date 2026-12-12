@@ -75,17 +75,16 @@ Not on this list? The approach travels. [Tell us about your sector](mailto:hello
 {pic("section-process", "03 · How we work")}
 
 ```mermaid
-%%{{init: {{"theme":"base","themeVariables":{{"fontFamily":"ui-sans-serif, system-ui, sans-serif","fontSize":"15px","primaryColor":"#18130e","primaryTextColor":"#f4f0e7","primaryBorderColor":"#c3773e","lineColor":"#c3773e","secondaryColor":"#f1dcc8","tertiaryColor":"#f4f0e7","edgeLabelBackground":"#f4f0e7"}}}}}}%%
 flowchart LR
-    U(["<b>01 · Understand</b><br/>how the work runs today,<br/>who is involved, what good looks like"])
-    S(["<b>02 · Shape</b><br/>what to build first, how it is measured,<br/>scope and cost agreed up front"])
-    B(["<b>03 · Build</b><br/>short cycles, working software<br/>at the end of each"])
-    G(["<b>04 · Grow</b><br/>launch, handover and support,<br/>we stay to measure and improve"])
+    U(["01 Understand: how the work runs today"])
+    S(["02 Shape: scope and cost agreed up front"])
+    B(["03 Build: short cycles, working software"])
+    G(["04 Grow: launch, handover, support"])
     U --> S --> B --> G
-    B -. test on real cases .-> B
-    G -. plan what comes next .-> S
+    G -.->|plan what comes next| S
     classDef ring fill:#18130e,stroke:#c3773e,stroke-width:2px,color:#f4f0e7
     class U,S,B,G ring
+    linkStyle default stroke:#c3773e,stroke-width:2px
 ```
 
 > [!TIP]
